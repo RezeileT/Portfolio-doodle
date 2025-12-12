@@ -1,9 +1,17 @@
-import io.nacular.doodle.application.Application
 import io.nacular.doodle.application.application
+import org.kodein.di.instance
 
 fun main() {
-    // launch full-screen
     application {
-        UsefulApp()
+        AnimatingFormApp(
+            display        = instance(),
+            fonts          = instance(),
+            animator       = instance(),
+            textMetrics    = instance(),
+            pathMetrics    = instance(),
+            theme          = instance(),
+            themeManager   = instance(),
+            textFieldStyler= instance(),
+        )
     }
 }

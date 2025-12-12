@@ -62,6 +62,7 @@ dependencies {
     implementation("io.nacular.doodle:controls:$doodleVersion")
     implementation("io.nacular.doodle:animation:$doodleVersion")
     implementation("io.nacular.doodle:themes:$doodleVersion")
+    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.8.0")
 }
 
 // ---- Función auxiliar y test ----
